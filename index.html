@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tweeter</title>
+</head>
+
+<body>
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <nav>
+        <img src="images/tweeter-logo.png" alt="Tweeter Logo" id="tweeter-logo">
+        <h1>Tweeter</h1>
+    </nav>
+
+    <main>
+        <div class="tweet-card">
+            <div class="tweet-box">
+                <div class="profile-picture">
+                    <img src="images/profile-placeholder.png" alt="Profile Picture">
+                </div>
+                <div class="tweet-input-wrapper">
+                    <textarea id="tweet-input" placeholder="What's happening?"></textarea>
+                    <div class="tweet-actions">
+                        <div class="tweet-actions-right">
+                            <label id="char-count">160 char remaining</label>
+                            <button id="tweet-button">Tweet</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sample-tweet">
+                <div class="sample-tweet-top">
+                    <div class="profile-picture">
+                        <img src="images/profile-placeholder.png" alt="Profile Picture">
+                    </div>
+                    <div class="tweet-body">
+                        <span class="name">David Davila</span>
+                        <span class="username">@davidid98</span>
+                        <span class="timestamp">- 6hr</span>
+                        <p>I love computers!</p>
+                    </div>
+                </div>
+                <div class="tweet-icons">
+                    <span class="icon"><img src="images/comment.png" alt="Comment Icon"><span>1</span></span>
+                    <span class="icon"><img src="images/retweet.png" alt="Retweet Icon"><span></span></span>
+                    <span class="icon"><img src="images/link.png" alt="Link Icon"><span>8</span></span>
+                    <span class="icon"><img src="images/upload.png" alt="Upload Icon"><span></span></span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
